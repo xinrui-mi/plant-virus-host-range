@@ -1,0 +1,185 @@
+country	continent	association_n	map_iso3	matched_world_name	match_method	matched_world
+China	Asia	14213	CHN	China	NaturalEarth:admin	TRUE
+United States	Americas	7225	USA	United States	NaturalEarth:name_long	TRUE
+India	Asia	5487	IND	India	NaturalEarth:admin	TRUE
+Brazil	Americas	3223	BRA	Brazil	NaturalEarth:admin	TRUE
+South Korea	Asia	2423	KOR	South Korea	NaturalEarth:admin	TRUE
+Pakistan	Asia	2159	PAK	Pakistan	NaturalEarth:admin	TRUE
+Japan	Asia	2098	JPN	Japan	NaturalEarth:admin	TRUE
+Spain	Europe	1936	ESP	Spain	NaturalEarth:admin	TRUE
+Australia	Oceania	1904	AUS	Australia	NaturalEarth:admin	TRUE
+France	Europe	1689	FRA	France	NaturalEarth:admin	TRUE
+South Africa	Africa	1664	ZAF	South Africa	NaturalEarth:admin	TRUE
+Iran	Asia	1492	IRN	Iran	NaturalEarth:admin	TRUE
+Germany	Europe	1348	DEU	Germany	NaturalEarth:admin	TRUE
+Italy	Europe	1083	ITA	Italy	NaturalEarth:admin	TRUE
+Russia	Europe	1073	RUS	Russia	NaturalEarth:admin	TRUE
+Kenya	Africa	1003	KEN	Kenya	NaturalEarth:admin	TRUE
+Turkey	Asia	997	TUR	Turkey	NaturalEarth:admin	TRUE
+Peru	Americas	930	PER	Peru	NaturalEarth:admin	TRUE
+Mexico	Americas	760	MEX	Mexico	NaturalEarth:admin	TRUE
+Poland	Europe	752	POL	Poland	NaturalEarth:admin	TRUE
+Netherlands	Europe	722	NLD	Netherlands	NaturalEarth:admin	TRUE
+Taiwan	Asia	610	TWN	Taiwan	NaturalEarth:admin	TRUE
+Canada	Americas	568	CAN	Canada	NaturalEarth:admin	TRUE
+Vietnam	Asia	565	VNM	Vietnam	NaturalEarth:admin	TRUE
+Uganda	Africa	541	UGA	Uganda	NaturalEarth:admin	TRUE
+Colombia	Americas	537	COL	Colombia	NaturalEarth:admin	TRUE
+United Kingdom	Europe	532	GBR	United Kingdom	NaturalEarth:admin	TRUE
+Indonesia	Asia	505	IDN	Indonesia	NaturalEarth:admin	TRUE
+Czechia	Europe	489	CZE	Czechia	NaturalEarth:admin	TRUE
+Madagascar	Africa	483	MDG	Madagascar	NaturalEarth:admin	TRUE
+Argentina	Americas	467	ARG	Argentina	NaturalEarth:admin	TRUE
+Hungary	Europe	448	HUN	Hungary	NaturalEarth:admin	TRUE
+Thailand	Asia	444	THA	Thailand	NaturalEarth:admin	TRUE
+Philippines	Asia	400	PHL	Philippines	NaturalEarth:admin	TRUE
+Tonga	Oceania	373	TON	Tonga	NaturalEarth:admin	TRUE
+Burkina Faso	Africa	360	BFA	Burkina Faso	NaturalEarth:admin	TRUE
+Slovenia	Europe	351	SVN	Slovenia	NaturalEarth:admin	TRUE
+Greece	Europe	328	GRC	Greece	NaturalEarth:admin	TRUE
+Tanzania	Africa	314	TZA	Tanzania	NaturalEarth:name	TRUE
+Nigeria	Africa	268	NGA	Nigeria	NaturalEarth:admin	TRUE
+New Zealand	Oceania	262	NZL	New Zealand	NaturalEarth:admin	TRUE
+Bangladesh	Asia	261	BGD	Bangladesh	NaturalEarth:admin	TRUE
+Côte d’Ivoire	Africa	260	CIV	Côte d'Ivoire	NaturalEarth:name	TRUE
+Congo - Kinshasa	Africa	260	NA	NA	NA	FALSE
+Réunion	Africa	240	NA	NA	NA	FALSE
+Ghana	Africa	239	GHA	Ghana	NaturalEarth:admin	TRUE
+Oman	Asia	226	OMN	Oman	NaturalEarth:admin	TRUE
+Kazakhstan	Asia	220	KAZ	Kazakhstan	NaturalEarth:admin	TRUE
+Sudan	Africa	218	SDN	Sudan	NaturalEarth:admin	TRUE
+Belgium	Europe	214	BEL	Belgium	NaturalEarth:admin	TRUE
+Ecuador	Americas	209	ECU	Ecuador	NaturalEarth:admin	TRUE
+Venezuela	Americas	206	VEN	Venezuela	NaturalEarth:admin	TRUE
+Sweden	Europe	198	SWE	Sweden	NaturalEarth:admin	TRUE
+Slovakia	Europe	187	SVK	Slovakia	NaturalEarth:admin	TRUE
+Finland	Europe	173	FIN	Finland	NaturalEarth:admin	TRUE
+Central African Republic	Africa	173	CAF	Central African Republic	NaturalEarth:admin	TRUE
+Chile	Americas	163	CHL	Chile	NaturalEarth:admin	TRUE
+Ethiopia	Africa	153	ETH	Ethiopia	NaturalEarth:admin	TRUE
+Israel	Asia	149	ISR	Israel	NaturalEarth:admin	TRUE
+Comoros	Africa	147	COM	Comoros	NaturalEarth:admin	TRUE
+Cuba	Americas	144	CUB	Cuba	NaturalEarth:admin	TRUE
+Jordan	Asia	142	JOR	Jordan	NaturalEarth:admin	TRUE
+Malaysia	Asia	141	MYS	Malaysia	NaturalEarth:admin	TRUE
+Switzerland	Europe	140	CHE	Switzerland	NaturalEarth:admin	TRUE
+Iraq	Asia	140	IRQ	Iraq	NaturalEarth:admin	TRUE
+Laos	Asia	134	LAO	Laos	NaturalEarth:admin	TRUE
+Zambia	Africa	126	ZMB	Zambia	NaturalEarth:admin	TRUE
+Cambodia	Asia	120	KHM	Cambodia	NaturalEarth:admin	TRUE
+Egypt	Africa	118	EGY	Egypt	NaturalEarth:admin	TRUE
+Serbia	Europe	117	SRB	Serbia	NaturalEarth:name	TRUE
+Rwanda	Africa	112	RWA	Rwanda	NaturalEarth:admin	TRUE
+Saudi Arabia	Asia	111	SAU	Saudi Arabia	NaturalEarth:admin	TRUE
+Papua New Guinea	Oceania	111	PNG	Papua New Guinea	NaturalEarth:admin	TRUE
+Tunisia	Africa	110	TUN	Tunisia	NaturalEarth:admin	TRUE
+Jamaica	Americas	105	JAM	Jamaica	NaturalEarth:admin	TRUE
+Estonia	Europe	105	EST	Estonia	NaturalEarth:admin	TRUE
+Morocco	Africa	104	MAR	Morocco	NaturalEarth:admin	TRUE
+Mozambique	Africa	102	MOZ	Mozambique	NaturalEarth:admin	TRUE
+Costa Rica	Americas	97	CRI	Costa Rica	NaturalEarth:admin	TRUE
+Croatia	Europe	97	HRV	Croatia	NaturalEarth:admin	TRUE
+Cameroon	Africa	91	CMR	Cameroon	NaturalEarth:admin	TRUE
+Syria	Asia	87	SYR	Syria	NaturalEarth:admin	TRUE
+Portugal	Europe	84	PRT	Portugal	NaturalEarth:admin	TRUE
+Mayotte	Africa	79	NA	NA	NA	FALSE
+Guatemala	Americas	75	GTM	Guatemala	NaturalEarth:admin	TRUE
+Malawi	Africa	71	MWI	Malawi	NaturalEarth:admin	TRUE
+Sri Lanka	Asia	69	LKA	Sri Lanka	NaturalEarth:admin	TRUE
+Montenegro	Europe	67	MNE	Montenegro	NaturalEarth:admin	TRUE
+Ireland	Europe	65	IRL	Ireland	NaturalEarth:admin	TRUE
+Mauritius	Africa	65	MUS	Mauritius	NaturalEarth:admin	TRUE
+Bulgaria	Europe	63	BGR	Bulgaria	NaturalEarth:admin	TRUE
+Dominican Republic	Americas	62	DOM	Dominican Republic	NaturalEarth:admin	TRUE
+Trinidad & Tobago	Americas	58	TTO	Trinidad and Tobago	NaturalEarth:admin	TRUE
+Zimbabwe	Africa	57	ZWE	Zimbabwe	NaturalEarth:admin	TRUE
+Nepal	Asia	49	NPL	Nepal	NaturalEarth:admin	TRUE
+Azerbaijan	Asia	47	AZE	Azerbaijan	NaturalEarth:admin	TRUE
+Benin	Africa	46	BEN	Benin	NaturalEarth:admin	TRUE
+Myanmar (Burma)	Asia	45	NA	NA	NA	FALSE
+Bolivia	Americas	43	BOL	Bolivia	NaturalEarth:admin	TRUE
+Mali	Africa	41	MLI	Mali	NaturalEarth:admin	TRUE
+Ukraine	Europe	40	UKR	Ukraine	NaturalEarth:admin	TRUE
+Burundi	Africa	40	BDI	Burundi	NaturalEarth:admin	TRUE
+Austria	Europe	39	AUT	Austria	NaturalEarth:admin	TRUE
+Norway	Europe	37	NOR	Norway	NaturalEarth:admin	TRUE
+Kuwait	Asia	35	KWT	Kuwait	NaturalEarth:admin	TRUE
+Latvia	Europe	35	LVA	Latvia	NaturalEarth:admin	TRUE
+Denmark	Europe	33	DNK	Denmark	NaturalEarth:admin	TRUE
+Guadeloupe	Americas	32	NA	NA	NA	FALSE
+Palestinian Territories	Asia	32	NA	NA	NA	FALSE
+Seychelles	Africa	28	SYC	Seychelles	NaturalEarth:admin	TRUE
+Uruguay	Americas	28	URY	Uruguay	NaturalEarth:admin	TRUE
+Lithuania	Europe	25	LTU	Lithuania	NaturalEarth:admin	TRUE
+Algeria	Africa	22	DZA	Algeria	NaturalEarth:admin	TRUE
+French Guiana	Americas	22	NA	NA	NA	FALSE
+Lebanon	Asia	22	LBN	Lebanon	NaturalEarth:admin	TRUE
+Vanuatu	Oceania	20	VUT	Vanuatu	NaturalEarth:admin	TRUE
+Togo	Africa	19	TGO	Togo	NaturalEarth:admin	TRUE
+Honduras	Americas	18	HND	Honduras	NaturalEarth:admin	TRUE
+Samoa	Oceania	17	WSM	Samoa	NaturalEarth:admin	TRUE
+Belarus	Europe	17	BLR	Belarus	NaturalEarth:admin	TRUE
+New Caledonia	Oceania	16	NCL	New Caledonia	NaturalEarth:admin	TRUE
+Niger	Africa	16	NER	Niger	NaturalEarth:admin	TRUE
+Congo - Brazzaville	Africa	15	NA	NA	NA	FALSE
+Yemen	Asia	15	YEM	Yemen	NaturalEarth:admin	TRUE
+Timor-Leste	Asia	15	TLS	Timor-Leste	NaturalEarth:name	TRUE
+Antarctica	Antarctica	15	ATA	Antarctica	NaturalEarth:admin	TRUE
+French Polynesia	Oceania	14	PYF	French Polynesia	NaturalEarth:admin	TRUE
+Fiji	Oceania	13	FJI	Fiji	NaturalEarth:admin	TRUE
+Nicaragua	Americas	12	NIC	Nicaragua	NaturalEarth:admin	TRUE
+Solomon Islands	Oceania	11	SLB	Solomon Islands	NaturalEarth:admin	TRUE
+Kosovo	Europe	11	KOS	Kosovo	NaturalEarth:admin	TRUE
+Uzbekistan	Asia	11	UZB	Uzbekistan	NaturalEarth:admin	TRUE
+Georgia	Asia	10	GEO	Georgia	NaturalEarth:admin	TRUE
+Bhutan	Asia	10	BTN	Bhutan	NaturalEarth:admin	TRUE
+Chad	Africa	10	TCD	Chad	NaturalEarth:admin	TRUE
+Bosnia & Herzegovina	Europe	9	BIH	Bosnia and Herzegovina	NaturalEarth:admin	TRUE
+Albania	Europe	9	ALB	Albania	NaturalEarth:admin	TRUE
+Paraguay	Americas	9	PRY	Paraguay	NaturalEarth:admin	TRUE
+Gabon	Africa	9	GAB	Gabon	NaturalEarth:admin	TRUE
+North Macedonia	Europe	9	MKD	North Macedonia	NaturalEarth:admin	TRUE
+Martinique	Americas	9	NA	NA	NA	FALSE
+Eritrea	Africa	9	ERI	Eritrea	NaturalEarth:admin	TRUE
+Singapore	Asia	8	SGP	Singapore	NaturalEarth:admin	TRUE
+Namibia	Africa	8	NAM	Namibia	NaturalEarth:admin	TRUE
+Armenia	Asia	7	ARM	Armenia	NaturalEarth:admin	TRUE
+Romania	Europe	7	ROU	Romania	NaturalEarth:admin	TRUE
+Belize	Americas	7	BLZ	Belize	NaturalEarth:admin	TRUE
+Turkmenistan	Asia	6	TKM	Turkmenistan	NaturalEarth:admin	TRUE
+Barbados	Americas	6	BRB	Barbados	NaturalEarth:admin	TRUE
+Cyprus	Asia	6	CYP	Cyprus	NaturalEarth:admin	TRUE
+Panama	Americas	6	PAN	Panama	NaturalEarth:admin	TRUE
+Yugoslavia	Europe	6	NA	NA	NA	FALSE
+Bermuda	Americas	6	BMU	Bermuda	NaturalEarth:admin	TRUE
+Haiti	Americas	6	HTI	Haiti	NaturalEarth:admin	TRUE
+Grenada	Americas	6	GRD	Grenada	NaturalEarth:admin	TRUE
+Afghanistan	Asia	5	AFG	Afghanistan	NaturalEarth:admin	TRUE
+Norfolk Island	Oceania	5	NFK	Norfolk Island	NaturalEarth:admin	TRUE
+Angola	Africa	5	AGO	Angola	NaturalEarth:admin	TRUE
+Moldova	Europe	4	MDA	Moldova	NaturalEarth:admin	TRUE
+Botswana	Africa	4	BWA	Botswana	NaturalEarth:admin	TRUE
+Czechoslovakia	Europe	4	NA	NA	NA	FALSE
+Cook Islands	Oceania	4	COK	Cook Islands	NaturalEarth:admin	TRUE
+Guinea	Africa	3	GIN	Guinea	NaturalEarth:admin	TRUE
+Sierra Leone	Africa	3	SLE	Sierra Leone	NaturalEarth:admin	TRUE
+South Sudan	Africa	3	SSD	South Sudan	NaturalEarth:admin	TRUE
+Lesotho	Africa	3	LSO	Lesotho	NaturalEarth:admin	TRUE
+Serbia and Montenegro	Europe	3	NA	NA	NA	FALSE
+Pacific Ocean	NA	2	NA	NA	NA	FALSE
+Kyrgyzstan	Asia	2	KGZ	Kyrgyzstan	NaturalEarth:admin	TRUE
+Libya	Africa	2	LBY	Libya	NaturalEarth:admin	TRUE
+Indian Ocean	NA	2	NA	NA	NA	FALSE
+Senegal	Africa	2	SEN	Senegal	NaturalEarth:admin	TRUE
+Equatorial Guinea	Africa	2	GNQ	Equatorial Guinea	NaturalEarth:admin	TRUE
+United Arab Emirates	Asia	2	ARE	United Arab Emirates	NaturalEarth:admin	TRUE
+Antigua & Barbuda	Americas	2	ATG	Antigua and Barbuda	NaturalEarth:admin	TRUE
+Greenland	Americas	1	GRL	Greenland	NaturalEarth:admin	TRUE
+Gambia	Africa	1	GMB	Gambia	NaturalEarth:admin	TRUE
+Hong Kong SAR China	Asia	1	NA	NA	NA	FALSE
+Arctic Ocean	NA	1	NA	NA	NA	FALSE
+Luxembourg	Europe	1	LUX	Luxembourg	NaturalEarth:admin	TRUE
+St. Vincent & Grenadines	Americas	1	NA	NA	NA	FALSE
+Suriname	Americas	1	SUR	Suriname	NaturalEarth:admin	TRUE
+St. Kitts & Nevis	Americas	1	KNA	St. Kitts and Nevis	NaturalEarth:name	TRUE
+Guyana	Americas	1	GUY	Guyana	NaturalEarth:admin	TRUE

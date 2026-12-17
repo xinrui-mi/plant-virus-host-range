@@ -1,0 +1,49 @@
+transmission_group	virus_family	virus_taxid_n	group_fraction
+Non-persistent	Betaflexiviridae	2	0.0689655172413793
+Non-persistent	Bromoviridae	4	0.137931034482759
+Non-persistent	Caulimoviridae	0	0
+Non-persistent	Closteroviridae	0	0
+Non-persistent	Geminiviridae	0	0
+Non-persistent	Potyviridae	21	0.724137931034483
+Non-persistent	Rhabdoviridae	0	0
+Non-persistent	Secoviridae	0	0
+Non-persistent	Solemoviridae	0	0
+Non-persistent	Spinareoviridae	0	0
+Non-persistent	Tombusviridae	1	0.0344827586206897
+Non-persistent	Tospoviridae	0	0
+Persistent non-propagative	Betaflexiviridae	0	0
+Persistent non-propagative	Bromoviridae	0	0
+Persistent non-propagative	Caulimoviridae	0	0
+Persistent non-propagative	Closteroviridae	0	0
+Persistent non-propagative	Geminiviridae	235	0.857664233576642
+Persistent non-propagative	Potyviridae	0	0
+Persistent non-propagative	Rhabdoviridae	0	0
+Persistent non-propagative	Secoviridae	4	0.0145985401459854
+Persistent non-propagative	Solemoviridae	21	0.0766423357664234
+Persistent non-propagative	Spinareoviridae	0	0
+Persistent non-propagative	Tombusviridae	9	0.0328467153284672
+Persistent non-propagative	Tospoviridae	0	0
+Persistent propagative	Betaflexiviridae	0	0
+Persistent propagative	Bromoviridae	0	0
+Persistent propagative	Caulimoviridae	0	0
+Persistent propagative	Closteroviridae	0	0
+Persistent propagative	Geminiviridae	0	0
+Persistent propagative	Potyviridae	0	0
+Persistent propagative	Rhabdoviridae	14	0.245614035087719
+Persistent propagative	Secoviridae	0	0
+Persistent propagative	Solemoviridae	0	0
+Persistent propagative	Spinareoviridae	5	0.087719298245614
+Persistent propagative	Tombusviridae	0	0
+Persistent propagative	Tospoviridae	29	0.508771929824562
+Semi-persistent	Betaflexiviridae	0	0
+Semi-persistent	Bromoviridae	0	0
+Semi-persistent	Caulimoviridae	4	0.129032258064516
+Semi-persistent	Closteroviridae	18	0.580645161290323
+Semi-persistent	Geminiviridae	0	0
+Semi-persistent	Potyviridae	1	0.032258064516129
+Semi-persistent	Rhabdoviridae	0	0
+Semi-persistent	Secoviridae	8	0.258064516129032
+Semi-persistent	Solemoviridae	0	0
+Semi-persistent	Spinareoviridae	0	0
+Semi-persistent	Tombusviridae	0	0
+Semi-persistent	Tospoviridae	0	0

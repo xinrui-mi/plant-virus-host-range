@@ -1,0 +1,10 @@
+row	count	group	colour_key	y	label_colour	label_face
+S0	4	Arthropod-associated sequence evidence	Arthropod-associated sequence evidence	8	#2b2b2b	plain
+S1	55	Arthropod-associated sequence evidence	Arthropod-associated sequence evidence	7	#2b2b2b	plain
+S2	318	Arthropod-associated sequence evidence	Arthropod-associated sequence evidence	6	#2b2b2b	plain
+S0–S2 union	319	Arthropod-associated sequence evidence	S0–S2 union	5	#2F8FB3	bold
+Overall	408	VIP-DB documented vector evidence	Documented vector relationship	3.5	#E64B35	bold
+Non-persistent	29	VIP-DB documented vector evidence	Non-persistent	2.5	#2b2b2b	plain
+Semi-persistent	31	VIP-DB documented vector evidence	Semi-persistent	1.8	#2b2b2b	plain
+Persistent non-propagative	274	VIP-DB documented vector evidence	Persistent non-propagative	1.1	#2b2b2b	plain
+Persistent propagative	57	VIP-DB documented vector evidence	Persistent propagative	0.4	#2b2b2b	plain

@@ -1,13 +1,13 @@
 metric	value	unit	source	check	note
-S0_supported_sequences	NOT_AVAILABLE	sequence	19 formal key numbers only reports integrated S0/S1/S2=4307; per-stage breakdown not in formal table	NOT_AVAILABLE	do not fabricate stage split
-S1_supported_sequences	NOT_AVAILABLE	sequence	same as above	NOT_AVAILABLE	do not fabricate stage split
-S2_supported_sequences	NOT_AVAILABLE	sequence	same as above	NOT_AVAILABLE	do not fabricate stage split
-S0S2_union_supported_sequences	4307	sequence	19/qc/03_key_numbers.tsv; S2/results/13_arthropod_sequence_supported_plant_ids.tsv (SHA bc76dec6...)	PASS	integrated S0/S1/S2 union
-S0S2_supported_association_records	4428	association	18/00_FINAL_KEY_NUMBERS.tsv; S2/results/14_D2_association_with_arthropod.tsv (SHA 65528768...)	PASS	S2-filled D2 association
-nonempty_seq_supported_virus_taxids	319	virus TaxID	04_formal_taxid_arthropod_vector_metrics.tsv	PASS	any_arthropod_sequence_support=TRUE
-documented_vector_virus_taxids	408	virus TaxID	04_formal_taxid_arthropod_vector_metrics.tsv	PASS	documented_vector=TRUE
+S0_supported_sequences	7	sequence	results/00_FINAL_KEY_NUMBERS.tsv (S0_supported_plant_sequences); S0/S1/S2 codes in curated sequence table	PASS	S0 component; evidence codes may overlap across S0/S1/S2
+S1_supported_sequences	1862	sequence	results/00_FINAL_KEY_NUMBERS.tsv (S1_supported_plant_sequences); S0/S1/S2 codes in curated sequence table	PASS	S1 component; evidence codes may overlap across S0/S1/S2
+S2_supported_sequences	4259	sequence	results/00_FINAL_KEY_NUMBERS.tsv (S2_supported_plant_sequences); S0/S1/S2 codes in curated sequence table	PASS	S2 component; evidence codes may overlap across S0/S1/S2
+S0S2_union_supported_sequences	4307	sequence	results/00_FINAL_KEY_NUMBERS.tsv (total_supported_plant_sequences); S0/S1/S2 codes in curated sequence table	PASS	integrated S0/S1/S2 union (S1 only 48; S2 only 2445; S1+S2 1807; S0+S1+S2 7)
+S0S2_supported_association_records	4428	association	results/00_FINAL_KEY_NUMBERS.tsv (supported_association_rows); curated association table	PASS	S2-filled D2 association
+nonempty_seq_supported_virus_taxids	319	virus TaxID	results/00_FINAL_KEY_NUMBERS.tsv (sequence_supported_taxid); derived TaxID-level table not bundled (see docs/KEY_RESULT_LOCATOR.md)	PASS	any_arthropod_sequence_support=TRUE
+documented_vector_virus_taxids	408	virus TaxID	results/00_FINAL_KEY_NUMBERS.tsv (documented_vector_taxid); derived TaxID-level table not bundled (see docs/KEY_RESULT_LOCATOR.md)	PASS	documented_vector=TRUE
 both_evidence_taxids_full_data	60	virus TaxID	derived from 04 master (5308 rows)	PASS (arithmetic)	full data, NOT the model subset
 neither_evidence_taxids_full_data	4641	virus TaxID	derived from 04 master	PASS (arithmetic)	full data
 both_evidence_taxids_model_subset	60	virus TaxID	derived from 04 master restricted to family-present 4836	PASS (arithmetic)	this is the 60 used in Fisher table
-unified_regression_sample	4836	virus TaxID	34_D2_Firth... n=4836; 04 master family-present	PASS	4836
+unified_regression_sample	4836	virus TaxID	results/05_firth_models.tsv (n=4836)	PASS	4836
 seq_supported_taxids_excluded_from_model	18	virus TaxID	derived: 319 (full) - 301 (seq+ in family-present frame) = 18	PASS (arithmetic)	excluded for no virus family

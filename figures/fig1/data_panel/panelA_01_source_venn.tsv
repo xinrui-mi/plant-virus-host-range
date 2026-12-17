@@ -1,0 +1,6 @@
+region	unique_sequence_n
+NCBI Virus only	69017
+NCBI Virus + Virus-Host DB (shared/coordinated)	2227
+Virus-Host DB only	843
+Land Flora RNA virome (no identity overlap with other sources)	2516
+TOTAL	74603

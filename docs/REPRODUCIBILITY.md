@@ -10,6 +10,8 @@ This package separates four layers of material.
   anchor-value cross-checks), not re-executed as scientific analyses.
 - **Figure-rendering layer.** Figures were rendered from formal plot-ready inputs or
   are author-provided final images, as recorded in `FIGURE_RENDERING_MAP.tsv`.
+  The bundled plot-ready inputs for Figures 1, 2, 3, 4 and S1 and their path mapping
+  are documented in `figures/FIGURE_INPUTS_README.md`.
 - **Upstream raw layer.** Raw download scripts, query strings and interactive
   raw-to-tidy curation steps are not bundled. See `EXTERNAL_INPUTS.md`.
 

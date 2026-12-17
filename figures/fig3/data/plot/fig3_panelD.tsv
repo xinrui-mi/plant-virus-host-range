@@ -1,0 +1,16 @@
+row_name	retention_class	y	outcome_short	null_value	effect	conf_low	conf_high	colour_key	scale	model	n
+Documented vector relationship	NA	6	Host family breadth Rate ratio	1	1.2952475701805666	1.2209629602445897	1.3740517302200408	Documented vector relationship	RR	host_family_by_documented_vector_quasipoisson	NA
+Documented vector relationship	NA	6	Maximum host distance Difference	0	0.61820839430118	0.48048346023146393	0.7559333283708961	Documented vector relationship	Difference	max_distance_by_documented_vector	NA
+Documented vector relationship	NA	6	Country breadth Rate ratio	1	1.13360100323522	1.08006061166474	1.18979548060289	Documented vector relationship	RR	country_by_documented_vector_association_family	NA
+Non-persistent	Short-retention / non-circulative	4	Host family breadth Rate ratio	1	1.82532468530478	1.60075237246719	2.08140263546684	Non-persistent	RR	host_family_n_M2_VC80_family_adjusted	29
+Semi-persistent	Short-retention / non-circulative	3	Host family breadth Rate ratio	1	1.29120681189382	1.08231687472296	1.54041304355323	Semi-persistent	RR	host_family_n_M2_VC80_family_adjusted	31
+Persistent non-propagative	Long-retention / circulative	2	Host family breadth Rate ratio	1	1.21193917956658	1.12636521227173	1.30401450521198	Persistent non-propagative	RR	host_family_n_M2_VC80_family_adjusted	274
+Persistent propagative	Long-retention / circulative	1	Host family breadth Rate ratio	1	1.267964560457	1.0659022915017	1.50833161669054	Persistent propagative	RR	host_family_n_M2_VC80_family_adjusted	57
+Non-persistent	Short-retention / non-circulative	4	Maximum host distance Difference	0	0.488112824407642	0.0353932975001394	0.940832351315144	Non-persistent	Difference	max_distance_M2_VC80_family_adjusted	29
+Semi-persistent	Short-retention / non-circulative	3	Maximum host distance Difference	0	0.428557612321015	-0.0174147563223913	0.874529980964421	Semi-persistent	Difference	max_distance_M2_VC80_family_adjusted	31
+Persistent non-propagative	Long-retention / circulative	2	Maximum host distance Difference	0	0.665264496126736	0.502699708053326	0.827829284200145	Persistent non-propagative	Difference	max_distance_M2_VC80_family_adjusted	274
+Persistent propagative	Long-retention / circulative	1	Maximum host distance Difference	0	0.794701084655576	0.407156449124962	1.18224572018619	Persistent propagative	Difference	max_distance_M2_VC80_family_adjusted	57
+Non-persistent	Short-retention / non-circulative	4	Country breadth Rate ratio	1	1.34410740830497	1.23687769629096	1.46063327884224	Non-persistent	RR	country_M2_association_family_adjusted	29
+Semi-persistent	Short-retention / non-circulative	3	Country breadth Rate ratio	1	1.16676595471548	1.03398139644058	1.31660279166479	Semi-persistent	RR	country_M2_association_family_adjusted	31
+Persistent non-propagative	Long-retention / circulative	2	Country breadth Rate ratio	1	1.0822459613754	1.01511913196922	1.15381168970902	Persistent non-propagative	RR	country_M2_association_family_adjusted	274
+Persistent propagative	Long-retention / circulative	1	Country breadth Rate ratio	1	0.844560171459184	0.707563896890777	1.00808122962395	Persistent propagative	RR	country_M2_association_family_adjusted	57

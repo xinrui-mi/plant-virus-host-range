@@ -1,0 +1,13 @@
+mode	outcome	removed_lineage	removed_n	full_n	full_effect	leaveout_effect	relative_abs_change	scale	null_value
+Non-persistent	Host family breadth	Cucumovirus	2	29	1.82532468530478	1.59553165310845	0.22359636606842	RR	1
+Persistent non-propagative	Host family breadth	Begomovirus	222	274	1.21193917956658	1.02478497894743	0.872632416772878	RR	1
+Persistent propagative	Host family breadth	Orthotospovirus	29	57	1.267964560457	0.779058397438966	2.05162467797528	RR	1
+Semi-persistent	Host family breadth	Nepovirus	1	31	1.29120681189382	0.966364336401034	1.1338708751686	RR	1
+Non-persistent	Host order breadth	Cucumovirus	2	29	1.68945443468438	1.57050157886758	0.139225446543137	RR	1
+Persistent non-propagative	Host order breadth	Begomovirus	222	274	1.20387106997377	1.04697250722222	0.752602594101913	RR	1
+Persistent propagative	Host order breadth	Orthotospovirus	29	57	1.20442922501415	0.791762931171154	2.25530108860178	RR	1
+Semi-persistent	Host order breadth	Crinivirus	10	31	1.26731541477425	0.91754171326112	1.36326272450336	RR	1
+Non-persistent	Maximum host taxonomic distance	Potyvirus	17	29	0.488112824407642	-0.081529854385655	1.16703075663828	Difference	0
+Persistent non-propagative	Maximum host taxonomic distance	Begomovirus	222	274	0.665264496126736	0.559765874156574	0.158581470354107	Difference	0
+Persistent propagative	Maximum host taxonomic distance	Orthotospovirus	29	57	0.794701084655576	0.45206201993276	0.431154645864509	Difference	0
+Semi-persistent	Maximum host taxonomic distance	Crinivirus	10	31	0.428557612321015	-0.138458645637047	1.32308058859851	Difference	0

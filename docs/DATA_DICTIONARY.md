@@ -31,7 +31,7 @@ One row per unique `sequence_id` (74,603 rows, 18 columns). Key = `sequence_id`.
 | 15 | rdrp65_unit_id | RdRp65 operational cluster unit. |
 | 16 | association_row_n | Number of association records for the sequence. |
 | 17 | arthropod_sequence_supported | `TRUE` if the sequence has integrated S0/S1/S2 arthropod-associated sequence evidence (4,307 sequences), otherwise `FALSE`. Verified per key against the formal sequence-level evidence file. |
-| 18 | arthropod_evidence_codes | Evidence codes (`S0`, `S1`, `S2`, semicolon-joined) for supported sequences; empty otherwise. Verified per key. |
+| 18 | arthropod_evidence_codes | Evidence codes (`S0`, `S1`, `S2`, semicolon-joined) for supported sequences; empty otherwise. Verified per key. The three codes may overlap on the same sequence (S0=7, S1=1,862, S2=4,259 sequences; union=4,307), so their counts must not be added; see `results/02_evidence_counts.tsv`. |
 
 ## virus_host_association_dataset.tsv.gz
 
@@ -71,7 +71,7 @@ One row per (sequence_id, host_taxid) association (77,467 rows, 33 columns). Key
 | 29 | landflora_record_id | Land Flora source record identifier. |
 | 30 | landflora_new_virus_id | Land Flora assigned virus identifier. |
 | 31 | landflora_evidence_tier | Land Flora evidence tier. |
-| 32 | landflora_strict_plant_infection | Strict plant-infection flag for Land Flora records. |
+| 32 | landflora_strict_plant_infection | Source-level strict plant-infection flag for Land Flora records (TRUE=841, FALSE=1,675). This is the original source label, not the final category of this study: 27 TRUE records were assigned to final category C because MP-positive plant infection was not verified per genome. The 27 records are listed in the Land Flora sheet of Supplementary Data S2. |
 | 33 | landflora_host_resolution_rank | Host resolution rank for Land Flora records. |
 
 ## Notes

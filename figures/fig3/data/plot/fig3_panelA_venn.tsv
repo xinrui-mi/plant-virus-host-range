@@ -1,0 +1,6 @@
+set	count	source
+sequence_only	259	04B/04_formal_taxid_arthropod_vector_metrics.tsv (any_arthropod_sequence_support==TRUE & documented_vector==FALSE)
+shared	60	04B/04_formal_taxid_arthropod_vector_metrics.tsv (both TRUE)
+vipdb_only	348	04B/04_formal_taxid_arthropod_vector_metrics.tsv (documented_vector==TRUE & any_arthropod_sequence_support==FALSE)
+sequence_total	319	04B/04_formal_taxid_arthropod_vector_metrics.tsv (any_arthropod_sequence_support==TRUE) == key_numbers union_taxid
+vipdb_total	408	04B/04_formal_taxid_arthropod_vector_metrics.tsv (documented_vector==TRUE) == key_numbers docvec_taxid

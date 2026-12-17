@@ -27,7 +27,7 @@ verifies only shipped files. For each analysis module:
 | 03 transmission ecology 04A | yes | Firth result tables in `results/` | VIPDB raw workbook (third party) or derived files under `data/analysis_data/` | static check only; not standalone-runnable |
 | 04 genus-host network | yes | plot-ready inputs + result tables | original HPC intermediate tables via neutralized roots | static check only |
 | 05 vector contextualization 06A/06B | yes | result tables in `results/` | prioritized external-evidence table under `data/external_evidence/` | static check only |
-| Figures 1-4, S1-S4 | yes | formal plot inputs under `figures/fig*/data/` | final author-layout images (not bundled) | figure rendering not re-executed |
+| Figures 1-4, S1-S4 | yes | formal plot-ready inputs under `figures/fig*/data/` for Figs 1, 2, 3, 4 and S1; see `figures/FIGURE_INPUTS_README.md` | final author-layout images (not bundled); Fig S2/S3/S4 are drawn from analysis modules | figure rendering not re-executed |
 
 The standalone TSWV isolate/trees case study of the original submission is not part
 of this release; its configuration and enforced preflight dependencies were removed.
