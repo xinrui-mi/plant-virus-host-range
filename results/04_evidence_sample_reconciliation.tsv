@@ -1,0 +1,10 @@
+item	n	reason
+full_data_taxids	5308	all formal D2 virus TaxIDs
+excluded_ambiguous_mode	16	fine4_status=no_four_class_mode (multi/ambiguous); audited, not modelled in 5-group
+five_group_raw_eligible	5292	5308 - 16
+excluded_family_less	472	virus_family absent (471 no-vector + 907191 semi-persistent)
+unified_regression_sample	4836	Firth/unified frame = 5308 - 472 family-less (includes the 16 ambiguous-mode TaxIDs); distinct from the 4820 five-group frame = 5292 - 472
+seq_supported_in_model	301	seq+ total among 4836 family-present frame (241 seq-only + 60 both)
+seq_supported_excluded	18	319 (full) - 301 (family-present frame); excluded for no virus family
+documented_in_model	407	documented_vector=TRUE among 4836 (408 - 1 family-less)
+both_in_model	60	Fisher table cell; matches derived 60

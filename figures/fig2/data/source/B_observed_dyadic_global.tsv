@@ -1,0 +1,2 @@
+model	host_n	pair_n	positive_pairs	beta_recomputed	beta_existing	beta_agree	conv_se	dyadic_se	beta_ci_low	beta_ci_high	odds_ratio	or_ci_low	or_ci_high	ci_status
+GLOBAL_D2	2266	2566245	31161	-1.2133983684	-1.2133983684	TRUE	0.0057687951	0.0396265525	-1.29112366154803	-1.13567307533193	0.297185615184142	0.274961645610974	0.321205852824049	FINAL_POSTLOCK_DYADIC

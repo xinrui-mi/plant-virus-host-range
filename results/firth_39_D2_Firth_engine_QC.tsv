@@ -1,0 +1,9 @@
+component	value
+engine_exit	0
+models_full_converged	3/3
+ci_all_bracketed	TRUE
+ci_available_n	4/5
+ci_unavailable_n	1
+max_full_adjusted_score	1.069e-04
+max_null_adjusted_score	1.093e-04
+max_ci_boundary_score	1.369e+00

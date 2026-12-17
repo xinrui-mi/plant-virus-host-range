@@ -1,0 +1,11 @@
+stage	n	note
+D2_unified_taxids	5308	all formal virus TaxIDs
+ambiguous_mode_excluded	16	16 multi/ambiguous four-class mode; audited not modelled
+five_group_raw_eligible	5292	5308-16
+family_less_excluded	472	471 no-vector + 907191 semi-persistent (no family)
+five_group_model_frame	4820	5292-472; family-adjusted modelling frame
+group_No_vector	4429	reference group (five-group model frame)
+group_Non_persistent	29	model frame; raw single-mode=29
+group_Semi_persistent	31	model frame n=31; raw single-mode=32 (907191 excluded)
+group_Persistent_nonpropagative	274	model frame
+group_Persistent_propagative	57	model frame

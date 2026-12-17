@@ -1,0 +1,47 @@
+block	metric	value	source	note
+D2	sequence_rows	74603	frozen 01_formal_sequence_master_D2_final.tsv	sha f3b2820a
+D2	association_rows	77467	frozen 02_formal_association_master_D2_final.tsv	sha 7633db96
+D2	virus_taxid_n	5308	T01 master	
+D2	host_family_n	295	Fig2 02_host_family_evidence	
+D2	country_n	184	Fig2 03_country_evidence	
+D2	RNA_sequences	50503	Fig1 01_Fig1_QC	
+D2	VC80_clusters	11228	Fig1 QC	main Fig1 display subset 11207
+D2	RdRP65_sequences	27409	Fig1 QC	1615 operational lineages
+D2	formal_genus_sequences	68422	Fig1 QC	200 genera
+D2	ICTV_family_n	64	Fig1 06_analysis_unit_coverage	
+D3	sequence_rows	69075	frozen D3	sha bd6d281b
+D3	association_rows	71888	frozen D3	sha dae699e9
+D3	virus_taxid_n	4119	T01 D3 master	
+S2	combined_input_sequences	121365	13_prep_input_QC	74603 plant + 46762 arthropod; dup 0
+S2	clusters	26333	13_S2_clstr_QC	one rep per cluster; rep sha mismatch 0
+S2	S0_supported_plant_sequences	7	13_arthropod_QC	exact accession overlap
+S2	S1_supported_plant_sequences	1862	13_arthropod_QC	11073 strict pairs at 95% id / 80% cov
+S2	S2_mixed_clusters	126	13_arthropod_QC	rep PLANT 77 / ARTH 49; 4683 members
+S2	S2_supported_plant_sequences	4259	13_arthropod_QC	
+S2	total_supported_plant_sequences	4307	13_arthropod_QC	S1 only 48; S2 only 2445; S1+S2 1807; S0+S1+S2 7
+S2	supported_association_rows	4428	14_arthropod_join_QC	
+S2	backfill_identical_columns	55	14 vs frozen key-aligned comparison	only cols 56/57 filled; 0 key mismatch
+04B	virus_taxid_D2	5308	04B_01_Fig4_QC	
+04B	sequence_supported_taxid	319	04B_01_Fig4_QC	S0/S1/S2 integrated
+04B	documented_vector_taxid	408	04B_01_Fig4_QC	from 1331 VIPDB relations
+04B	four_mode_single_taxid	392	04B_01_Fig4_QC	29/32/274/57
+04B	four_mode_model_eligible	391	19_sample_flow_summary	excludes 907191 (no family)
+04B	retention_single_group_taxid	401	04B_01_Fig4_QC	61 short / 340 long
+04B	KW_host_family_H	17.3121	04B_09	df 3, p 6.10e-04, n 392
+04B	KW_host_order_H	18.207	04B_09	df 3, p 3.99e-04
+04B	KW_max_distance_H	17.1655	04B_09	df 3, p 6.53e-04, n 368
+04B	retention_host_family_W_p	0.01921	04B_12	n 401
+04B	maxdist_MAIN_n	4501	04B_18	STRICT 3777; MULTI 1214
+Firth	F2_analysis_n	4836	34/32 tables	family present + finite qc + exposure/outcome
+Firth	Fisher_OR	3.0039	30_D2_Fisher	CI 2.1790-4.0928, p 1.02e-10
+Firth	M0_beta_seq	1.105107	35 M0 / 34	OR 3.0195 (2.2159-4.0600), penLRT LR 42.8703 p 5.85e-11
+Firth	M1_beta_seq	0.978537	35 M1	OR 2.6606 (1.9028-3.6698), LR 29.8858 p 4.58e-08
+Firth	M1_beta_log1pqc	1.450726	35 M1	CI 1.2878-1.6159, LR 299.80 p 3.64e-67
+Firth	M2_beta_seq	-0.0431131	35 M2	OR 0.9578 (0.6588-1.3731), LR 0.0533 p 0.8174
+Firth	M2_family_LR	418.57	35 M2 fam	df 60, p 3.37e-55
+Firth	M2_qc_LR	357.6648	35 M2 qc	df 1, p 9.08e-80; CI unavailable (precision limit)
+Firth	engine_QC	3/3 converged; CI 4/5; 0 fatal	39_D2_Firth_engine_QC	max adjusted score 1.07e-04
+History	D0_sequences	80028	20_three_source_sequence_master_FINAL.tsv	
+History	removed_to_final	5425	04_D0_to_final_sequence_flow_by_family	satellite 5028 (92.7%)
+History	seq_evidence_taxid	319	03_reviewer_number_reconciliation	D0 340 -> 319, lost 21, gained 0
+History	doc_vector_taxid	408	03_reviewer_number_reconciliation	D0 410 -> 408, lost 2, gained 0

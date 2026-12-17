@@ -1,0 +1,12 @@
+output_id	manuscript_location	description	formal_value	source_file	status
+O01	Results 2.1 / Fig1	D2 composition	74,603 seq / 77,467 assoc / 5,308 virus TaxID	results/00_FINAL_KEY_NUMBERS.tsv	STATIC_CHECK_ONLY
+O02	Results 2.1 / Fig1	VC80 clusters	11,228 final VC80 clusters / 11,207 Figure 1 display subset	results/00_FINAL_KEY_NUMBERS.tsv	STATIC_CHECK_ONLY
+O03	Results 2.1 / Fig1	RdRp65	27,409 members / 1,615 lineages	results/00_FINAL_KEY_NUMBERS.tsv	STATIC_CHECK_ONLY
+O04	Fig2 Panels A-D	host relatedness	global beta -1.2133983684	results/FINAL_GLOBAL_DYADIC.tsv	STATIC_CHECK_ONLY
+O05	Fig2 Panel B null / Results 2.2	degree-preserving null (999 permutations)	observed beta -1.2133983684, null median -0.184152697811726, empirical P=0.001	figures/fig2/data/source/B_null999_summary.tsv; figures/fig2/data/source/B_observed_dyadic_global.tsv; analysis/02_host_relatedness_and_phylogeny/host_relatedness/R1_03B_degree_preserving_null.R	STATIC_CHECK_ONLY
+O06	Results 2.3 / Fig2d	phylogeny host spectrum	12/12 families BH-significant in primary and support-stratified tests; 9/12 at >=3 seq/cluster	results/01_FINAL_main_summary_BH.tsv	STATIC_CHECK_ONLY
+O07	Results 2.4 / Fig3b / Table S3	Firth transmission models (n=4,836 TaxIDs)	Firth OR 3.02 (M0), 2.66 (M1), 0.96 (M2)	results/05_firth_models.tsv	STATIC_CHECK_ONLY
+O08	Results 2.5 / Fig4a-c, S4	genus-host network	199 genera / 196 host families / 1,724 edges / 11 modules / 9 prioritized genera; S4a recovery 68.5-100%	results/; figures/fig4/data/plot/ (Figure S4 image is author-provided, manuscript Figure S4)	STATIC_CHECK_ONLY
+O09	Results 2.5 / Fig4d / Table S4 C3	vector contextualization; support-eligible Firth v2 (genus-level)	199 genera: M0 60.758242, M1 5.158269, M3 5.043850; 97 genera: M2 5.242509, M4 6.405451	Supplementary Data S1, Table S4 section C3 (rows 272-276; authoritative for genus-level M0-M4). results/firth_*.tsv holds TaxID-level Firth models (different analysis unit) and does not contain these genus-level values.	STATIC_CHECK_ONLY
+O10	Methods / D3	sensitivity dataset (D3 only)	D3: 69,075 sequences / 71,888 associations / 4,119 virus TaxIDs	results/00_FINAL_KEY_NUMBERS.tsv	STATIC_CHECK_ONLY
+O11	Supplementary	Data S1 / Data S2	Supplementary Data S1 (8 sheets) and S2 (5 sheets)	supplementary/Supplementary_Data_S1.xlsx; supplementary/Supplementary_Data_S2.xlsx	STATIC_CHECK_ONLY

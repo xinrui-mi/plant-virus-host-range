@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+title: "Host Relatedness and Variation in Host Use across Plant Virus Lineages Worldwide"
+message: >-
+  If you use this repository, please cite the associated manuscript and this
+  data and analysis companion.
+type: dataset
+authors:
+  - family-names: "Mi"
+    given-names: "Xinrui"
+  - family-names: "Liu"
+    given-names: "Xin"
+  - family-names: "Chen"
+    given-names: "Shiyu"
+  - family-names: "Deng"
+    given-names: "Ziqing"
+  - family-names: "Zhao"
+    given-names: "Hailong"
+  - family-names: "Wang"
+    given-names: "Daxi"
+abstract: >-
+  Analysis-ready datasets, final analysis code, derived result tables and
+  supplementary workbooks for a global study of plant-virus host use. The
+  resource covers 74,603 virus sequences and 77,467 virus-host association
+  records spanning 64 virus families, 295 plant families and 184 countries
+  and territories.
+keywords:
+  - plant virus
+  - host range
+  - virus-host association
+  - host relatedness
+  - phylogenetic constraint
+  - arthropod transmission
+  - virus-host network
+license:
+  - MIT
+  - CC-BY-NC-SA-4.0
+repository-code: "https://github.com/xinrui-mi/plant-virus-host-range"
+url: "https://github.com/xinrui-mi/plant-virus-host-range"
+version: 1.0.0
+date-released: "2026-12-17"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Mi"
+      given-names: "Xinrui"
+    - family-names: "Liu"
+      given-names: "Xin"
+    - family-names: "Chen"
+      given-names: "Shiyu"
+    - family-names: "Deng"
+      given-names: "Ziqing"
+    - family-names: "Zhao"
+      given-names: "Hailong"
+    - family-names: "Wang"
+      given-names: "Daxi"
+  title: "Host Relatedness and Variation in Host Use across Plant Virus Lineages Worldwide"
+  year: 2026

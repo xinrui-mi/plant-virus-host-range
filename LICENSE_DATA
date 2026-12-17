@@ -1,0 +1,42 @@
+Data licence
+
+Licence for author-compiled integration fields:
+
+To the extent that the authors hold rights in the compilation and original
+contributions to the curated datasets, these contributions are made available
+under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+License. Third-party materials remain subject to their respective original
+licenses and terms of use.
+
+Licence deed: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+This statement does NOT re-license any third-party source record, does NOT place
+the NCBI database as a whole under NonCommercial terms, and does NOT alter the
+original CC BY 4.0 status of the Land Flora RNA virome dataset. Source fields and
+record-level source labels in `data/curated/` are preserved.
+
+Third-party terms retained (see docs/SOURCES_AND_LICENSES.md for evidence):
+
+ - Virus–Host DB: CC BY-NC-SA 4.0 (attribution, non-commercial, share-alike);
+   cite Mihara et al. 2016 and credit the database.
+ - Land Flora RNA virome: dataset-level CC BY 4.0
+   (Figshare 10.6084/m9.figshare.30688322.v7).
+ - NCBI Virus / GenBank / NCBI Taxonomy: NCBI places no restrictions on use or
+   distribution; acknowledge NLM; submitter- or jurisdiction-specific rights
+   may still apply (see NCBI policy).
+ - ICTV MSL41.v1 / VMR: CC BY 4.0.
+ - VIP-DB: redistribution terms not confirmed. No raw VIP-DB vector detail is
+   redistributed; only author-derived summary results appear in `results/` and
+   the supplementary workbooks.
+
+The two arthropod-evidence columns in `data/curated/`
+(`arthropod_sequence_supported`, `arthropod_evidence_codes`) are author-compiled
+from publicly available sequence records and do not carry VIP-DB raw table content.
+
+The manuscript supplementary workbooks under `supplementary/` are the frozen
+submission versions; their use follows the journal's terms. Locked byte-identical
+copies are included here for reader convenience.
+
+This licence applies only to the authors' original contributions and integration
+work in the curated tables. It does not override the terms of any third-party
+source record or of the manuscript supplementary workbooks described above.

@@ -1,0 +1,2 @@
+model	term	df	constrained_cols	lr_stat	p_value_penLRT	full_penalized_logLik	null_penalized_logLik	penalized_likelihood_ratio	null_status	null_converged	null_stop_reason	null_iters	null_max_abs_adjusted_score	test_id
+M0	seq_supported_factor	1	seq_supported_factor	42.8702569950124	5.84932467363956e-11	-1370.7723476487	-1392.20747614621	21.4351284975062	CONVERGED	TRUE	SCORE	8	5.21377385709343e-12	M0_seq

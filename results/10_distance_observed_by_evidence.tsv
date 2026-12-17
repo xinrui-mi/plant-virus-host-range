@@ -1,0 +1,14 @@
+group	distance_level	total_host_pairs	positive_host_pairs	observed_sharing_probability	distance_level_included	data_status	source
+no sequence support	1	6797	2114	0.311019567456231	1	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+no sequence support	6	79291	2	2.52235436556482e-05	6	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+no sequence support	5	145582	25	0.000171724526383756	5	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+no sequence support	4	2027298	14324	0.00706556214231948	4	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+no sequence support	3	47861	453	0.00946490879839535	3	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+no sequence support	2	68025	5845	0.0859242925395075	2	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+no sequence support	0	256	147	0.57421875	0	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+sequence-supported	4	62647	8338	0.133094960652545	4	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+sequence-supported	3	1080	180	0.166666666666667	3	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+sequence-supported	2	3413	1056	0.309405215353062	2	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+sequence-supported	5	368	0	0	5	zero sharing	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+sequence-supported	1	374	217	0.580213903743316	1	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv
+sequence-supported	0	14	10	0.714285714285714	0	observed	19/04B/13_host_distance_by_sequence_evidence_group.tsv

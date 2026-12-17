@@ -1,0 +1,5 @@
+dataset	evidence	lineage_n	host_family_median	host_family_q1	host_family_q3	host_order_median	host_order_q1	host_order_q3	test	point_15_median_hf	point_15_median_ho	source
+main_LF_AplusB	no sequence support	1564	1	1.000000	2.000000	1	1.000000	1.000000	NOT_AVAILABLE in formal 15/16 (descriptive medians only)	1.000000	1.000000	19/04B/16_RdRP65_sensitivity_summary.tsv + 15_RdRP65...sensitivity.tsv
+main_LF_AplusB	sequence-supported	51	2	1.000000	6.000000	2	1.000000	5.000000	NOT_AVAILABLE in formal 15/16 (descriptive medians only)	2.000000	2.000000	19/04B/16_RdRP65_sensitivity_summary.tsv + 15_RdRP65...sensitivity.tsv
+strict_LF_A_only	no sequence support	1090	1	1.000000	2.000000	1	1.000000	1.000000	NOT_AVAILABLE in formal 15/16 (descriptive medians only)	1.000000	1.000000	19/04B/16_RdRP65_sensitivity_summary.tsv + 15_RdRP65...sensitivity.tsv
+strict_LF_A_only	sequence-supported	41	1	1.000000	3.000000	1	1.000000	3.000000	NOT_AVAILABLE in formal 15/16 (descriptive medians only)	1.000000	1.000000	19/04B/16_RdRP65_sensitivity_summary.tsv + 15_RdRP65...sensitivity.tsv

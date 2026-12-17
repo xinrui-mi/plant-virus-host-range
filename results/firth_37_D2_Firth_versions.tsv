@@ -1,0 +1,18 @@
+component	value
+R	4.4.3
+data.table	1.18.4
+python	Python 3.12.12
+numpy	
+firth_engine	firth_engine_v3.1.py (reuses validated firth_impl/firth_formal; full-design constrained)
+firth_impl_sha256	e09931135be1750793e555e7f0a18ee07af98a806f37c5e60d80866b7b31d7f0  HPC_ROOT/project/biye/0_newstart/0_rawseq/final_three_source/three_source_revision_R1/5_analysis/R1_final_v3/transmission_ecology_v3/scripts_firth/firth_impl.py
+firth_formal_sha256	525c3cfe4128e975bd4c8718fd4f7562f2f8112e4ab102e519d60d358b332af2  HPC_ROOT/project/biye/0_newstart/0_rawseq/final_three_source/three_source_revision_R1/5_analysis/R1_final_v3/transmission_ecology_v3/scripts_firth/firth_formal.py
+method_firth	Jeffreys/Firth penalized logistic; modified-score Newton with damping
+penalty	0.5*log det(X'WX) on the FULL design matrix, retained under constraints
+adjusted_score	U*=X'(y-p+h(0.5-p)), h=p(1-p)*diag(X(X'WX)^-1 X')
+ci_method	profile penalized likelihood on FULL design; root of 2*(pl_full-pl(t))=qchisq(0.95,1); bracket+Brent; status+score recorded
+test_method	full-design constrained penLRT: beta[tested]=0, ALL nuisance re-estimated on Xm; LR=2*(pl_full-pl_null)
+df_rule	df = number of coefficients actually constrained (family test: k-1)
+previous_test_error	OLD: compared penalized loglik of different-dimension design matrices (Xm vs Xr); abandoned
+convergence_diag	full fit + each null fit + both CI boundaries: status, converged, iters, max_abs_adjusted_score
+status_policy	NON_CONVERGED / unbracketed root / rank deficiency => engine exit 2, no silent acceptance
+sample_rule	current-ICTV virus_family present & finite VC80 qc_pass & non-missing exposure/outcome

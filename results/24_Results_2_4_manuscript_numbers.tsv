@@ -1,0 +1,34 @@
+item	statistic	value_raw	value_publication	formal_source	note
+D2 baseline	sequences	74603	74,603	18/00_FINAL_KEY_NUMBERS.tsv	
+D2 baseline	association records	77467	77,467	18/00_FINAL_KEY_NUMBERS.tsv	
+D2 baseline	virus TaxIDs	5308	5,308	19/inputs/00_input_provenance.tsv	
+D2 baseline	VC80 Figure-1 display subset	11207	11,207	18/00_FINAL_KEY_NUMBERS.tsv	
+S0-S2 union	supported sequences	4307	4,307	19/qc/03_key_numbers.tsv	
+Evidence	sequence-positive TaxIDs (full)	319	319	04B/04 master	
+Evidence	vector-documented TaxIDs (full)	408	408	04B/04 master	
+Evidence	unified regression n	4836	4,836	18 Firth / 04B/04 master	
+Fisher	OR (95% CI)	3.00391108230828 (2.17896008787802-4.09283989401089)	3.00 (2.18-4.09)	19/04D/30	
+Firth M0	OR (95% CI)	3.0195480882375 (2.21586479226868-4.06004065948216)	3.02 (2.22-4.06)	18/07_firth/34	
+Firth M1	OR (95% CI)	2.66056051809504 (1.90279553871932-3.66977275203085)	2.66 (1.90-3.67)	18/07_firth/34	
+Firth M2	OR (95% CI)	0.957802971814437 (0.658785566405456-1.37313047366967)	0.96 (0.66-1.37)	18/07_firth/34	p=0.8174; fully family-adjusted
+Ordinary logistic (NON-Firth)	OR, p	0.950470962293182, 0.787561	0.95, p=0.788	19/04D/32	never label as Firth M2
+Seq evidence	host family β	0.140643768896072	0.141	19/04B/07	p=1.25e-4
+Seq evidence	host order β	0.108489701005113	0.108	19/04B/07	p=1.45e-3
+Vector evidence	host family β	0.25870185076471	0.259	19/04B/07	p=1.2e-17
+Vector evidence	max distance β	0.61820839430118	0.618	19/04B/17 MAIN	
+Mode/host_family_n	Non-persistent RR	1.82532468530478	1.83	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=3.7e-19; n=4820
+Mode/host_family_n	Semi-persistent RR	1.29120681189382	1.29	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=0.00455; n=4820
+Mode/host_family_n	Persistent non-propagative RR	1.21193917956658	1.21	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=2.78e-07; n=4820
+Mode/host_family_n	Persistent propagative RR	1.267964560457	1.27	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=0.00737; n=4820
+Mode/host_order_n	Non-persistent RR	1.68945443468438	1.69	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=3.35e-15; n=4820
+Mode/host_order_n	Semi-persistent RR	1.26731541477425	1.27	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=0.00511; n=4820
+Mode/host_order_n	Persistent non-propagative RR	1.20387106997377	1.20	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=7.59e-08; n=4820
+Mode/host_order_n	Persistent propagative RR	1.20442922501415	1.20	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=0.0245; n=4820
+Mode/max_host_taxonomic_distance	Non-persistent RR	1.62923865748983	1.63	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=0.0346; n=4485
+Mode/max_host_taxonomic_distance	Semi-persistent RR	1.53504180058679	1.54	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=0.0597; n=4485
+Mode/max_host_taxonomic_distance	Persistent non-propagative RR	1.94500489957073	1.95	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=1.33e-15; n=4485
+Mode/max_host_taxonomic_distance	Persistent propagative RR	2.21377916533153	2.21	19/04D/26_04D_five_group_host_range_primary_contrasts.tsv	p=5.94e-05; n=4485
+Country/NP	RR	1.34410740830497	1.34	19/04D/29	
+Distance decay	Δβ no-ev minus evidence	0.759824593349057	0.760	19/04B/14	DESCRIPTIVE only
+RdRp65 main	host family median (support vs none)	2 vs 1	2 vs 1	19/04B/16	descriptive
+RdRp65 strict	host family median (support vs none)	1 vs 1	1 vs 1	19/04B/16	descriptive; LF A-only

@@ -1,0 +1,14 @@
+quantity	value	source
+beta_no_sequence_support	-1.34052254900572	14 (descriptive, NOT inferential)
+beta_sequence_supported	-0.5806979556566629	14 + interaction = -1.340523+0.759825
+delta_beta	0.759824593349057	14 interaction term (descriptive only)
+[host_node_subsampling] delta_beta_median	0.755802714865488	04C/18 (empirical quantile envelope, NOT 95% CI)
+[host_node_subsampling] delta_beta_q025	0.674579097138028	04C/18
+[host_node_subsampling] delta_beta_q975	0.856435051088334	04C/18
+[host_node_subsampling] delta_beta_positive_fraction	1	04C/18
+[host_node_subsampling] successful_iterations	100/100	04C/QC_03
+[virus_taxid_subsampling] delta_beta_median	0.811564318824587	04C/18 (empirical quantile envelope, NOT 95% CI)
+[virus_taxid_subsampling] delta_beta_q025	0.300821195362352	04C/18
+[virus_taxid_subsampling] delta_beta_q975	1.00773213136397	04C/18
+[virus_taxid_subsampling] delta_beta_positive_fraction	1	04C/18
+[virus_taxid_subsampling] successful_iterations	100/100	04C/QC_03

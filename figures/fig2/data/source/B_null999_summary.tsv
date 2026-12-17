@@ -1,0 +1,13 @@
+metric	value
+observed_beta	-1.2133983703185
+null_iter	999
+null_beta_median	-0.184152697811726
+null_beta_q025	-0.240144798831641
+null_beta_q975	-0.114070134802555
+empirical_p_recomputed	0.001
+empirical_p_reported	0.001
+max_beta_refit_diff	0
+obs_minus_null_median	-1.029246
+obs_in_null_quantile	below_q025
+swaps_requested	50100
+median_swap_completion	1.0000
