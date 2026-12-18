@@ -2,7 +2,7 @@ item	statistic	value_raw	value_publication	formal_source	note
 D2 baseline	sequences	74603	74,603	18/00_FINAL_KEY_NUMBERS.tsv	
 D2 baseline	association records	77467	77,467	18/00_FINAL_KEY_NUMBERS.tsv	
 D2 baseline	virus TaxIDs	5308	5,308	19/inputs/00_input_provenance.tsv	
-D2 baseline	VC80 Figure-1 display subset	11207	11,207	18/00_FINAL_KEY_NUMBERS.tsv	
+D2 baseline	VC80s retained after biological quality control	11207	11,207	18/00_FINAL_KEY_NUMBERS.tsv	
 S0-S2 union	supported sequences	4307	4,307	19/qc/03_key_numbers.tsv	
 Evidence	sequence-positive TaxIDs (full)	319	319	04B/04 master	
 Evidence	vector-documented TaxIDs (full)	408	408	04B/04 master	

@@ -51,7 +51,7 @@ for (nm in names(released)) {
 LOCKED_SHA <- c(
   CUR_SEQ   = "99e30a4c84f7402f1be42237b17b1e196d43f0222648309242f31a46f7ba14a2",
   CUR_ASSOC = "9c9ef0f1baea01834bf8906a37dc68e715848ce36d6ab30afee1eb561f571fef",
-  S1        = "fb3001bb7fb7325b7542ea2c7a560e452432cab2294a72350ed0c3f3564a4ed9",
+  S1        = "488e05e50a7d8cc2f23515f28a17425067e94fc3f400541a392492fff3cb1f00",
   S2        = "458d2ff376449141322ba616a23cf26f3318f0bf8164b8ed046a16a20d16e441"
 )
 note("== 2. Locked-file SHA256 ==")

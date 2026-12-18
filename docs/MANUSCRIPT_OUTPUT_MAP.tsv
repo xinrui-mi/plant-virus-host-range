@@ -1,6 +1,6 @@
 output_id	manuscript_location	description	formal_value	source_file	status
 O01	Results 2.1 / Fig1	D2 composition	74,603 seq / 77,467 assoc / 5,308 virus TaxID	results/00_FINAL_KEY_NUMBERS.tsv	STATIC_CHECK_ONLY
-O02	Results 2.1 / Fig1	VC80 clusters	11,228 final VC80 clusters / 11,207 Figure 1 display subset	results/00_FINAL_KEY_NUMBERS.tsv	STATIC_CHECK_ONLY
+O02	Results 2.1 / Fig1	VC80 clusters	11,228 raw clusters, 21 excluded by biological quality control, 11,207 retained as VC80s.	results/00_FINAL_KEY_NUMBERS.tsv	STATIC_CHECK_ONLY
 O03	Results 2.1 / Fig1	RdRp65	27,409 members / 1,615 lineages	results/00_FINAL_KEY_NUMBERS.tsv	STATIC_CHECK_ONLY
 O04	Fig2 Panels A-D	host relatedness	global beta -1.2133983684	results/FINAL_GLOBAL_DYADIC.tsv	STATIC_CHECK_ONLY
 O05	Fig2 Panel B null / Results 2.2	degree-preserving null (999 permutations)	observed beta -1.2133983684, null median -0.184152697811726, empirical P=0.001	figures/fig2/data/source/B_null999_summary.tsv; figures/fig2/data/source/B_observed_dyadic_global.tsv; analysis/02_host_relatedness_and_phylogeny/host_relatedness/R1_03B_degree_preserving_null.R	STATIC_CHECK_ONLY

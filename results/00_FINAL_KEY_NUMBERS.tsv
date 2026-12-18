@@ -5,7 +5,7 @@ D2	virus_taxid_n	5308	T01 master
 D2	host_family_n	295	Fig2 02_host_family_evidence	
 D2	country_n	184	Fig2 03_country_evidence	
 D2	RNA_sequences	50503	Fig1 01_Fig1_QC	
-D2	VC80_clusters	11228	Fig1 QC	main Fig1 display subset 11207
+D2	VC80_clusters	11228	Fig1 QC	11,228 raw clusters, 21 excluded by biological quality control, 11,207 retained as VC80s.
 D2	RdRP65_sequences	27409	Fig1 QC	1615 operational lineages
 D2	formal_genus_sequences	68422	Fig1 QC	200 genera
 D2	ICTV_family_n	64	Fig1 06_analysis_unit_coverage	

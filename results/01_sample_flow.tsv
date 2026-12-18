@@ -7,7 +7,7 @@ D3_association_master	association	71888	18/00_FINAL_KEY_NUMBERS.tsv	PASS	D3 anch
 D3_virus_taxid	virus TaxID	4119	18/00_FINAL_KEY_NUMBERS.tsv	PASS	D3 anchor
 S0S2_supported_plant_sequences	sequence	4307	19/qc/03_key_numbers.tsv (S0/S1/S2 integrated)	PASS	4,307 sequences
 S0S2_supported_association_rows	association	4428	18/00_FINAL_KEY_NUMBERS.tsv (S2)	PASS	S2-filled association rows
-VC80_clusters_total	VC80 cluster	11228	18/00_FINAL_KEY_NUMBERS.tsv	PASS	main Fig1 display subset 11207
+VC80_clusters_total	VC80 cluster	11228	18/00_FINAL_KEY_NUMBERS.tsv	PASS	11,228 raw clusters, 21 excluded by biological quality control, 11,207 retained as VC80s.
 RdRP65_operational_lineages	RdRp65 unit	1615	19/qc/03_key_numbers.tsv	PASS	1564 no support + 51 supported
 Firth_unified_sample	virus TaxID	4836	34_D2_Firth... / 04_formal metrics (family present)	PASS	5308 - 472 family-less = 4836 model-eligible
 five_group_raw_eligible	virus TaxID	5292	19_04D_five_group_inclusion_audit.tsv	PASS	5308 - 16 ambiguous mode
