@@ -12,6 +12,6 @@ The plotting scripts were written against the author's working-tree convention a
 | Figure 4 | `fig4/*.R` | `fig4/data/plot/fig4_*.tsv` | in-repository `fig4/data/plot/` (as coded) |
 | Figure S1 | `figS1/01_plot_FigS1_R1.R` | `figS1/data/source/rdrp65_01_sharing_by_distance.tsv` | in-repository `figS1/data/source/` (as coded) |
 | Figure S2 (12-family phylogeny) | analysis module `02_host_relatedness_and_phylogeny` | family-tree inputs are not bundled (`FAMILY_TREE_DIR` undefined in released config); aggregate results in `results/01_FINAL_main_summary_BH.tsv` | external input required |
-| Figure S4 (prioritized-genera stability) | not bundled as a standalone script | summary results in `results/17-19_*.tsv`; author final image not bundled | results tables bundled; final image not bundled |
+| Figure S4 (prioritized-genera stability) | not bundled as a standalone script | Supplementary Data S1, Table S4, sections A and D; author final image not bundled | no standalone script or figure input directory; final image not bundled |
 
 Numeric results quoted in figure captions are also tabulated in Supplementary Data S1 (Tables S2–S4) and in `results/`; see `docs/FIGURE_RENDERING_MAP.tsv` and `docs/KEY_RESULT_LOCATOR.md`.
